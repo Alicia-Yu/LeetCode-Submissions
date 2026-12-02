@@ -6,6 +6,7 @@ Collection of LeetCode problems
 ## Linked List
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0002-add-two-numbers](https://github.com/Alicia-Yu/LeetCode-Submissions/tree/main/0002-add-two-numbers/) | Medium |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/Alicia-Yu/LeetCode-Submissions/tree/main/0019-remove-nth-node-from-end-of-list/) | Medium |
 | [0024-swap-nodes-in-pairs](https://github.com/Alicia-Yu/LeetCode-Submissions/tree/main/0024-swap-nodes-in-pairs/) | Medium |
 | [0061-rotate-list](https://github.com/Alicia-Yu/LeetCode-Submissions/tree/main/0061-rotate-list/) | Medium |
@@ -21,6 +22,7 @@ Collection of LeetCode problems
 ## Recursion
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0002-add-two-numbers](https://github.com/Alicia-Yu/LeetCode-Submissions/tree/main/0002-add-two-numbers/) | Medium |
 | [0024-swap-nodes-in-pairs](https://github.com/Alicia-Yu/LeetCode-Submissions/tree/main/0024-swap-nodes-in-pairs/) | Medium |
 | [0203-remove-linked-list-elements](https://github.com/Alicia-Yu/LeetCode-Submissions/tree/main/0203-remove-linked-list-elements/) | Easy |
 | [0206-reverse-linked-list](https://github.com/Alicia-Yu/LeetCode-Submissions/tree/main/0206-reverse-linked-list/) | Easy |
@@ -47,4 +49,8 @@ Collection of LeetCode problems
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0141-linked-list-cycle](https://github.com/Alicia-Yu/LeetCode-Submissions/tree/main/0141-linked-list-cycle/) | Easy |
+## Math
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0002-add-two-numbers](https://github.com/Alicia-Yu/LeetCode-Submissions/tree/main/0002-add-two-numbers/) | Medium |
 <!---LeetCode Topics End-->
