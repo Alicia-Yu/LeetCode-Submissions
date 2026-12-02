@@ -6,6 +6,7 @@ Collection of LeetCode problems
 ## Linked List
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0083-remove-duplicates-from-sorted-list](https://github.com/Alicia-Yu/LeetCode-Submissions/tree/main/0083-remove-duplicates-from-sorted-list/) | Easy |
 | [0086-partition-list](https://github.com/Alicia-Yu/LeetCode-Submissions/tree/main/0086-partition-list/) | Medium |
 | [0141-linked-list-cycle](https://github.com/Alicia-Yu/LeetCode-Submissions/tree/main/0141-linked-list-cycle/) | Easy |
 | [0160-intersection-of-two-linked-lists](https://github.com/Alicia-Yu/LeetCode-Submissions/tree/main/0160-intersection-of-two-linked-lists/) | Easy |
