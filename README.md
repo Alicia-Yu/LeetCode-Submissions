@@ -7,6 +7,7 @@ Collection of LeetCode problems
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0024-swap-nodes-in-pairs](https://github.com/Alicia-Yu/LeetCode-Submissions/tree/main/0024-swap-nodes-in-pairs/) | Medium |
+| [0061-rotate-list](https://github.com/Alicia-Yu/LeetCode-Submissions/tree/main/0061-rotate-list/) | Medium |
 | [0082-remove-duplicates-from-sorted-list-ii](https://github.com/Alicia-Yu/LeetCode-Submissions/tree/main/0082-remove-duplicates-from-sorted-list-ii/) | Medium |
 | [0083-remove-duplicates-from-sorted-list](https://github.com/Alicia-Yu/LeetCode-Submissions/tree/main/0083-remove-duplicates-from-sorted-list/) | Easy |
 | [0086-partition-list](https://github.com/Alicia-Yu/LeetCode-Submissions/tree/main/0086-partition-list/) | Medium |
@@ -25,6 +26,7 @@ Collection of LeetCode problems
 ## Two Pointers
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0061-rotate-list](https://github.com/Alicia-Yu/LeetCode-Submissions/tree/main/0061-rotate-list/) | Medium |
 | [0082-remove-duplicates-from-sorted-list-ii](https://github.com/Alicia-Yu/LeetCode-Submissions/tree/main/0082-remove-duplicates-from-sorted-list-ii/) | Medium |
 | [0086-partition-list](https://github.com/Alicia-Yu/LeetCode-Submissions/tree/main/0086-partition-list/) | Medium |
 | [0141-linked-list-cycle](https://github.com/Alicia-Yu/LeetCode-Submissions/tree/main/0141-linked-list-cycle/) | Easy |
