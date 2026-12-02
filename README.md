@@ -6,6 +6,7 @@ Collection of LeetCode problems
 ## Linked List
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0086-partition-list](https://github.com/Alicia-Yu/LeetCode-Submissions/tree/main/0086-partition-list/) | Medium |
 | [0141-linked-list-cycle](https://github.com/Alicia-Yu/LeetCode-Submissions/tree/main/0141-linked-list-cycle/) | Easy |
 | [0160-intersection-of-two-linked-lists](https://github.com/Alicia-Yu/LeetCode-Submissions/tree/main/0160-intersection-of-two-linked-lists/) | Easy |
 | [0203-remove-linked-list-elements](https://github.com/Alicia-Yu/LeetCode-Submissions/tree/main/0203-remove-linked-list-elements/) | Easy |
@@ -20,6 +21,7 @@ Collection of LeetCode problems
 ## Two Pointers
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0086-partition-list](https://github.com/Alicia-Yu/LeetCode-Submissions/tree/main/0086-partition-list/) | Medium |
 | [0141-linked-list-cycle](https://github.com/Alicia-Yu/LeetCode-Submissions/tree/main/0141-linked-list-cycle/) | Easy |
 | [0160-intersection-of-two-linked-lists](https://github.com/Alicia-Yu/LeetCode-Submissions/tree/main/0160-intersection-of-two-linked-lists/) | Easy |
 | [2130-maximum-twin-sum-of-a-linked-list](https://github.com/Alicia-Yu/LeetCode-Submissions/tree/main/2130-maximum-twin-sum-of-a-linked-list/) | Medium |
