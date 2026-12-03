@@ -58,6 +58,7 @@ Collection of LeetCode problems
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0002-add-two-numbers](https://github.com/Alicia-Yu/LeetCode-Submissions/tree/main/0002-add-two-numbers/) | Medium |
+| [0048-rotate-image](https://github.com/Alicia-Yu/LeetCode-Submissions/tree/main/0048-rotate-image/) | Medium |
 | [0070-climbing-stairs](https://github.com/Alicia-Yu/LeetCode-Submissions/tree/main/0070-climbing-stairs/) | Easy |
 | [0509-fibonacci-number](https://github.com/Alicia-Yu/LeetCode-Submissions/tree/main/0509-fibonacci-number/) | Easy |
 | [1137-n-th-tribonacci-number](https://github.com/Alicia-Yu/LeetCode-Submissions/tree/main/1137-n-th-tribonacci-number/) | Easy |
@@ -76,11 +77,13 @@ Collection of LeetCode problems
 ## Array
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0048-rotate-image](https://github.com/Alicia-Yu/LeetCode-Submissions/tree/main/0048-rotate-image/) | Medium |
 | [0054-spiral-matrix](https://github.com/Alicia-Yu/LeetCode-Submissions/tree/main/0054-spiral-matrix/) | Medium |
 | [0059-spiral-matrix-ii](https://github.com/Alicia-Yu/LeetCode-Submissions/tree/main/0059-spiral-matrix-ii/) | Medium |
 ## Matrix
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0048-rotate-image](https://github.com/Alicia-Yu/LeetCode-Submissions/tree/main/0048-rotate-image/) | Medium |
 | [0054-spiral-matrix](https://github.com/Alicia-Yu/LeetCode-Submissions/tree/main/0054-spiral-matrix/) | Medium |
 | [0059-spiral-matrix-ii](https://github.com/Alicia-Yu/LeetCode-Submissions/tree/main/0059-spiral-matrix-ii/) | Medium |
 ## Simulation
