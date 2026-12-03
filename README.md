@@ -21,6 +21,7 @@ Collection of LeetCode problems
 | [0328-odd-even-linked-list](https://github.com/Alicia-Yu/LeetCode-Submissions/tree/main/0328-odd-even-linked-list/) | Medium |
 | [0876-middle-of-the-linked-list](https://github.com/Alicia-Yu/LeetCode-Submissions/tree/main/0876-middle-of-the-linked-list/) | Easy |
 | [2130-maximum-twin-sum-of-a-linked-list](https://github.com/Alicia-Yu/LeetCode-Submissions/tree/main/2130-maximum-twin-sum-of-a-linked-list/) | Medium |
+| [2326-spiral-matrix-iv](https://github.com/Alicia-Yu/LeetCode-Submissions/tree/main/2326-spiral-matrix-iv/) | Medium |
 ## Recursion
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -80,15 +81,18 @@ Collection of LeetCode problems
 | [0048-rotate-image](https://github.com/Alicia-Yu/LeetCode-Submissions/tree/main/0048-rotate-image/) | Medium |
 | [0054-spiral-matrix](https://github.com/Alicia-Yu/LeetCode-Submissions/tree/main/0054-spiral-matrix/) | Medium |
 | [0059-spiral-matrix-ii](https://github.com/Alicia-Yu/LeetCode-Submissions/tree/main/0059-spiral-matrix-ii/) | Medium |
+| [2326-spiral-matrix-iv](https://github.com/Alicia-Yu/LeetCode-Submissions/tree/main/2326-spiral-matrix-iv/) | Medium |
 ## Matrix
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0048-rotate-image](https://github.com/Alicia-Yu/LeetCode-Submissions/tree/main/0048-rotate-image/) | Medium |
 | [0054-spiral-matrix](https://github.com/Alicia-Yu/LeetCode-Submissions/tree/main/0054-spiral-matrix/) | Medium |
 | [0059-spiral-matrix-ii](https://github.com/Alicia-Yu/LeetCode-Submissions/tree/main/0059-spiral-matrix-ii/) | Medium |
+| [2326-spiral-matrix-iv](https://github.com/Alicia-Yu/LeetCode-Submissions/tree/main/2326-spiral-matrix-iv/) | Medium |
 ## Simulation
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0054-spiral-matrix](https://github.com/Alicia-Yu/LeetCode-Submissions/tree/main/0054-spiral-matrix/) | Medium |
 | [0059-spiral-matrix-ii](https://github.com/Alicia-Yu/LeetCode-Submissions/tree/main/0059-spiral-matrix-ii/) | Medium |
+| [2326-spiral-matrix-iv](https://github.com/Alicia-Yu/LeetCode-Submissions/tree/main/2326-spiral-matrix-iv/) | Medium |
 <!---LeetCode Topics End-->
