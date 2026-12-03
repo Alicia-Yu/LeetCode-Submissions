@@ -22,6 +22,7 @@ Collection of LeetCode problems
 | [0234-palindrome-linked-list](https://github.com/Alicia-Yu/LeetCode-Submissions/tree/main/0234-palindrome-linked-list/) | Easy |
 | [0328-odd-even-linked-list](https://github.com/Alicia-Yu/LeetCode-Submissions/tree/main/0328-odd-even-linked-list/) | Medium |
 | [0876-middle-of-the-linked-list](https://github.com/Alicia-Yu/LeetCode-Submissions/tree/main/0876-middle-of-the-linked-list/) | Easy |
+| [1290-convert-binary-number-in-a-linked-list-to-integer](https://github.com/Alicia-Yu/LeetCode-Submissions/tree/main/1290-convert-binary-number-in-a-linked-list-to-integer/) | Easy |
 | [2130-maximum-twin-sum-of-a-linked-list](https://github.com/Alicia-Yu/LeetCode-Submissions/tree/main/2130-maximum-twin-sum-of-a-linked-list/) | Medium |
 | [2326-spiral-matrix-iv](https://github.com/Alicia-Yu/LeetCode-Submissions/tree/main/2326-spiral-matrix-iv/) | Medium |
 ## Recursion
@@ -71,6 +72,7 @@ Collection of LeetCode problems
 | [0070-climbing-stairs](https://github.com/Alicia-Yu/LeetCode-Submissions/tree/main/0070-climbing-stairs/) | Easy |
 | [0509-fibonacci-number](https://github.com/Alicia-Yu/LeetCode-Submissions/tree/main/0509-fibonacci-number/) | Easy |
 | [1137-n-th-tribonacci-number](https://github.com/Alicia-Yu/LeetCode-Submissions/tree/main/1137-n-th-tribonacci-number/) | Easy |
+| [1290-convert-binary-number-in-a-linked-list-to-integer](https://github.com/Alicia-Yu/LeetCode-Submissions/tree/main/1290-convert-binary-number-in-a-linked-list-to-integer/) | Easy |
 ## Dynamic Programming
 | Problem Name | Difficulty |
 | ------- | ------- |
