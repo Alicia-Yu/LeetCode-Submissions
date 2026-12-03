@@ -58,13 +58,16 @@ Collection of LeetCode problems
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0002-add-two-numbers](https://github.com/Alicia-Yu/LeetCode-Submissions/tree/main/0002-add-two-numbers/) | Medium |
+| [0070-climbing-stairs](https://github.com/Alicia-Yu/LeetCode-Submissions/tree/main/0070-climbing-stairs/) | Easy |
 | [0509-fibonacci-number](https://github.com/Alicia-Yu/LeetCode-Submissions/tree/main/0509-fibonacci-number/) | Easy |
 ## Dynamic Programming
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0070-climbing-stairs](https://github.com/Alicia-Yu/LeetCode-Submissions/tree/main/0070-climbing-stairs/) | Easy |
 | [0509-fibonacci-number](https://github.com/Alicia-Yu/LeetCode-Submissions/tree/main/0509-fibonacci-number/) | Easy |
 ## Memoization
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0070-climbing-stairs](https://github.com/Alicia-Yu/LeetCode-Submissions/tree/main/0070-climbing-stairs/) | Easy |
 | [0509-fibonacci-number](https://github.com/Alicia-Yu/LeetCode-Submissions/tree/main/0509-fibonacci-number/) | Easy |
 <!---LeetCode Topics End-->
