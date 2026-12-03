@@ -29,6 +29,7 @@ Collection of LeetCode problems
 | [0024-swap-nodes-in-pairs](https://github.com/Alicia-Yu/LeetCode-Submissions/tree/main/0024-swap-nodes-in-pairs/) | Medium |
 | [0203-remove-linked-list-elements](https://github.com/Alicia-Yu/LeetCode-Submissions/tree/main/0203-remove-linked-list-elements/) | Easy |
 | [0206-reverse-linked-list](https://github.com/Alicia-Yu/LeetCode-Submissions/tree/main/0206-reverse-linked-list/) | Easy |
+| [0509-fibonacci-number](https://github.com/Alicia-Yu/LeetCode-Submissions/tree/main/0509-fibonacci-number/) | Easy |
 ## Two Pointers
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -57,4 +58,13 @@ Collection of LeetCode problems
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0002-add-two-numbers](https://github.com/Alicia-Yu/LeetCode-Submissions/tree/main/0002-add-two-numbers/) | Medium |
+| [0509-fibonacci-number](https://github.com/Alicia-Yu/LeetCode-Submissions/tree/main/0509-fibonacci-number/) | Easy |
+## Dynamic Programming
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0509-fibonacci-number](https://github.com/Alicia-Yu/LeetCode-Submissions/tree/main/0509-fibonacci-number/) | Easy |
+## Memoization
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0509-fibonacci-number](https://github.com/Alicia-Yu/LeetCode-Submissions/tree/main/0509-fibonacci-number/) | Easy |
 <!---LeetCode Topics End-->
