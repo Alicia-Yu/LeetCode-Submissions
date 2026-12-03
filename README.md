@@ -77,12 +77,15 @@ Collection of LeetCode problems
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0054-spiral-matrix](https://github.com/Alicia-Yu/LeetCode-Submissions/tree/main/0054-spiral-matrix/) | Medium |
+| [0059-spiral-matrix-ii](https://github.com/Alicia-Yu/LeetCode-Submissions/tree/main/0059-spiral-matrix-ii/) | Medium |
 ## Matrix
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0054-spiral-matrix](https://github.com/Alicia-Yu/LeetCode-Submissions/tree/main/0054-spiral-matrix/) | Medium |
+| [0059-spiral-matrix-ii](https://github.com/Alicia-Yu/LeetCode-Submissions/tree/main/0059-spiral-matrix-ii/) | Medium |
 ## Simulation
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0054-spiral-matrix](https://github.com/Alicia-Yu/LeetCode-Submissions/tree/main/0054-spiral-matrix/) | Medium |
+| [0059-spiral-matrix-ii](https://github.com/Alicia-Yu/LeetCode-Submissions/tree/main/0059-spiral-matrix-ii/) | Medium |
 <!---LeetCode Topics End-->
