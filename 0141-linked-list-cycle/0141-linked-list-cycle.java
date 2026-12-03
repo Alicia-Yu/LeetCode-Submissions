@@ -12,17 +12,17 @@
 public class Solution {
     public boolean hasCycle(ListNode head) {
         if (head == null) {
-            return false;
+            return false; 
         }
         ListNode slow = head;
         ListNode fast = head.next;
-        while (slow != fast) {
+        while (fast != slow) {
             if (fast == null || fast.next == null) {
-                return false; 
+                return false;
             }
             slow = slow.next;
             fast = fast.next.next; 
         }
-        return true; 
+        return true;
     }
 }
