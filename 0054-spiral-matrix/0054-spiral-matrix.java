@@ -1,38 +1,38 @@
 class Solution {
     public List<Integer> spiralOrder(int[][] matrix) {
-        List<Integer> result = new ArrayList<>();
+        List<Integer> m = new ArrayList<>();
         int rows = matrix.length;
         int columns = matrix[0].length;
         int topRow = 0;
+        int bottomRow = rows - 1;
         int leftCol = 0;
-        int rightCol = columns - 1;
-        int botRow = rows - 1; 
-        while (result.size() < rows * columns) {
+        int rightCol =  columns - 1;
+        while (m.size() < rows * columns) {
             //top row
-            for (int col = leftCol ; col <= rightCol; col++) {
-                result.add(matrix[topRow][col]); 
+            for (int c = leftCol; c <= rightCol; c++) {
+                m.add(matrix[topRow][c]); 
             }
             //right col
-            for (int row = topRow + 1; row <= botRow; row ++) {
-                result.add(matrix[row][rightCol]);
+            for (int r = topRow + 1; r <= bottomRow; r ++) {
+                m.add(matrix[r][rightCol]);
             }
-            //botom row
-            if (topRow != botRow) {
-                for (int col = rightCol - 1; col >= leftCol; col --) {
-                    result.add(matrix[botRow][col]);
+            if (topRow != bottomRow) {
+                //bottom row
+                for (int c = rightCol - 1; c >= leftCol; c --) {
+                    m.add(matrix[bottomRow][c]);
                 }
             }
-            //left col
-            if (leftCol != rightCol) {
-                for (int row = botRow - 1; row > topRow; row --) {
-                    result.add(matrix[row][leftCol]);
+            if (rightCol != leftCol) {
+                //left col
+                for (int r = bottomRow - 1; r > topRow; r --) {
+                    m.add(matrix[r][leftCol]);
                 }
             }
             topRow ++;
-            leftCol ++;
+            bottomRow --;
             rightCol --;
-            botRow --; 
+            leftCol ++; 
         }
-        return result; 
+        return m; 
     }
 }
