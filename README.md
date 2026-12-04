@@ -52,6 +52,7 @@ Collection of LeetCode problems
 ## Stack
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0020-valid-parentheses](https://github.com/Alicia-Yu/LeetCode-Submissions/tree/main/0020-valid-parentheses/) | Easy |
 | [0143-reorder-list](https://github.com/Alicia-Yu/LeetCode-Submissions/tree/main/0143-reorder-list/) | Medium |
 | [0234-palindrome-linked-list](https://github.com/Alicia-Yu/LeetCode-Submissions/tree/main/0234-palindrome-linked-list/) | Easy |
 | [2130-maximum-twin-sum-of-a-linked-list](https://github.com/Alicia-Yu/LeetCode-Submissions/tree/main/2130-maximum-twin-sum-of-a-linked-list/) | Medium |
@@ -105,4 +106,12 @@ Collection of LeetCode problems
 | [0054-spiral-matrix](https://github.com/Alicia-Yu/LeetCode-Submissions/tree/main/0054-spiral-matrix/) | Medium |
 | [0059-spiral-matrix-ii](https://github.com/Alicia-Yu/LeetCode-Submissions/tree/main/0059-spiral-matrix-ii/) | Medium |
 | [2326-spiral-matrix-iv](https://github.com/Alicia-Yu/LeetCode-Submissions/tree/main/2326-spiral-matrix-iv/) | Medium |
+## String
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0020-valid-parentheses](https://github.com/Alicia-Yu/LeetCode-Submissions/tree/main/0020-valid-parentheses/) | Easy |
+## Bracket Sequences
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0020-valid-parentheses](https://github.com/Alicia-Yu/LeetCode-Submissions/tree/main/0020-valid-parentheses/) | Easy |
 <!---LeetCode Topics End-->
