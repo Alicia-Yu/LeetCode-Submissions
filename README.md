@@ -60,6 +60,7 @@ Collection of LeetCode problems
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0001-two-sum](https://github.com/Alicia-Yu/LeetCode-Submissions/tree/main/0001-two-sum/) | Easy |
+| [0049-group-anagrams](https://github.com/Alicia-Yu/LeetCode-Submissions/tree/main/0049-group-anagrams/) | Medium |
 | [0141-linked-list-cycle](https://github.com/Alicia-Yu/LeetCode-Submissions/tree/main/0141-linked-list-cycle/) | Easy |
 | [0160-intersection-of-two-linked-lists](https://github.com/Alicia-Yu/LeetCode-Submissions/tree/main/0160-intersection-of-two-linked-lists/) | Easy |
 | [0217-contains-duplicate](https://github.com/Alicia-Yu/LeetCode-Submissions/tree/main/0217-contains-duplicate/) | Easy |
@@ -94,6 +95,7 @@ Collection of LeetCode problems
 | ------- | ------- |
 | [0001-two-sum](https://github.com/Alicia-Yu/LeetCode-Submissions/tree/main/0001-two-sum/) | Easy |
 | [0048-rotate-image](https://github.com/Alicia-Yu/LeetCode-Submissions/tree/main/0048-rotate-image/) | Medium |
+| [0049-group-anagrams](https://github.com/Alicia-Yu/LeetCode-Submissions/tree/main/0049-group-anagrams/) | Medium |
 | [0054-spiral-matrix](https://github.com/Alicia-Yu/LeetCode-Submissions/tree/main/0054-spiral-matrix/) | Medium |
 | [0059-spiral-matrix-ii](https://github.com/Alicia-Yu/LeetCode-Submissions/tree/main/0059-spiral-matrix-ii/) | Medium |
 | [0217-contains-duplicate](https://github.com/Alicia-Yu/LeetCode-Submissions/tree/main/0217-contains-duplicate/) | Easy |
@@ -115,6 +117,7 @@ Collection of LeetCode problems
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0020-valid-parentheses](https://github.com/Alicia-Yu/LeetCode-Submissions/tree/main/0020-valid-parentheses/) | Easy |
+| [0049-group-anagrams](https://github.com/Alicia-Yu/LeetCode-Submissions/tree/main/0049-group-anagrams/) | Medium |
 | [0242-valid-anagram](https://github.com/Alicia-Yu/LeetCode-Submissions/tree/main/0242-valid-anagram/) | Easy |
 ## Bracket Sequences
 | Problem Name | Difficulty |
@@ -123,6 +126,7 @@ Collection of LeetCode problems
 ## Sorting
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0049-group-anagrams](https://github.com/Alicia-Yu/LeetCode-Submissions/tree/main/0049-group-anagrams/) | Medium |
 | [0217-contains-duplicate](https://github.com/Alicia-Yu/LeetCode-Submissions/tree/main/0217-contains-duplicate/) | Easy |
 | [0242-valid-anagram](https://github.com/Alicia-Yu/LeetCode-Submissions/tree/main/0242-valid-anagram/) | Easy |
 <!---LeetCode Topics End-->
