@@ -142,5 +142,10 @@ Collection of LeetCode problems
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0035-search-insert-position](https://github.com/Alicia-Yu/LeetCode-Submissions/tree/main/0035-search-insert-position/) | Easy |
+| [0278-first-bad-version](https://github.com/Alicia-Yu/LeetCode-Submissions/tree/main/0278-first-bad-version/) | Easy |
 | [0704-binary-search](https://github.com/Alicia-Yu/LeetCode-Submissions/tree/main/0704-binary-search/) | Easy |
+## Interactive
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0278-first-bad-version](https://github.com/Alicia-Yu/LeetCode-Submissions/tree/main/0278-first-bad-version/) | Easy |
 <!---LeetCode Topics End-->
