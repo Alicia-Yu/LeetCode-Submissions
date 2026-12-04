@@ -104,6 +104,7 @@ Collection of LeetCode problems
 | [0059-spiral-matrix-ii](https://github.com/Alicia-Yu/LeetCode-Submissions/tree/main/0059-spiral-matrix-ii/) | Medium |
 | [0088-merge-sorted-array](https://github.com/Alicia-Yu/LeetCode-Submissions/tree/main/0088-merge-sorted-array/) | Easy |
 | [0217-contains-duplicate](https://github.com/Alicia-Yu/LeetCode-Submissions/tree/main/0217-contains-duplicate/) | Easy |
+| [0704-binary-search](https://github.com/Alicia-Yu/LeetCode-Submissions/tree/main/0704-binary-search/) | Easy |
 | [2326-spiral-matrix-iv](https://github.com/Alicia-Yu/LeetCode-Submissions/tree/main/2326-spiral-matrix-iv/) | Medium |
 ## Matrix
 | Problem Name | Difficulty |
@@ -136,4 +137,8 @@ Collection of LeetCode problems
 | [0088-merge-sorted-array](https://github.com/Alicia-Yu/LeetCode-Submissions/tree/main/0088-merge-sorted-array/) | Easy |
 | [0217-contains-duplicate](https://github.com/Alicia-Yu/LeetCode-Submissions/tree/main/0217-contains-duplicate/) | Easy |
 | [0242-valid-anagram](https://github.com/Alicia-Yu/LeetCode-Submissions/tree/main/0242-valid-anagram/) | Easy |
+## Binary Search
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0704-binary-search](https://github.com/Alicia-Yu/LeetCode-Submissions/tree/main/0704-binary-search/) | Easy |
 <!---LeetCode Topics End-->
