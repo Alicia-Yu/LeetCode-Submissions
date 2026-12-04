@@ -98,6 +98,7 @@ Collection of LeetCode problems
 | ------- | ------- |
 | [0001-two-sum](https://github.com/Alicia-Yu/LeetCode-Submissions/tree/main/0001-two-sum/) | Easy |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Alicia-Yu/LeetCode-Submissions/tree/main/0026-remove-duplicates-from-sorted-array/) | Easy |
+| [0035-search-insert-position](https://github.com/Alicia-Yu/LeetCode-Submissions/tree/main/0035-search-insert-position/) | Easy |
 | [0048-rotate-image](https://github.com/Alicia-Yu/LeetCode-Submissions/tree/main/0048-rotate-image/) | Medium |
 | [0049-group-anagrams](https://github.com/Alicia-Yu/LeetCode-Submissions/tree/main/0049-group-anagrams/) | Medium |
 | [0054-spiral-matrix](https://github.com/Alicia-Yu/LeetCode-Submissions/tree/main/0054-spiral-matrix/) | Medium |
@@ -140,5 +141,6 @@ Collection of LeetCode problems
 ## Binary Search
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0035-search-insert-position](https://github.com/Alicia-Yu/LeetCode-Submissions/tree/main/0035-search-insert-position/) | Easy |
 | [0704-binary-search](https://github.com/Alicia-Yu/LeetCode-Submissions/tree/main/0704-binary-search/) | Easy |
 <!---LeetCode Topics End-->
