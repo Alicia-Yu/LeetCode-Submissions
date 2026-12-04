@@ -19,9 +19,6 @@ class Solution {
                 tCounts.put(c, 1); 
             }
         }
-        if (sCounts.equals(tCounts)) {
-            return true; 
-        }
-        return false; 
+        return (sCounts.equals(tCounts));
     }
 }
