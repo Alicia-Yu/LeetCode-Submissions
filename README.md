@@ -44,6 +44,7 @@ Collection of LeetCode problems
 | [0061-rotate-list](https://github.com/Alicia-Yu/LeetCode-Submissions/tree/main/0061-rotate-list/) | Medium |
 | [0082-remove-duplicates-from-sorted-list-ii](https://github.com/Alicia-Yu/LeetCode-Submissions/tree/main/0082-remove-duplicates-from-sorted-list-ii/) | Medium |
 | [0086-partition-list](https://github.com/Alicia-Yu/LeetCode-Submissions/tree/main/0086-partition-list/) | Medium |
+| [0088-merge-sorted-array](https://github.com/Alicia-Yu/LeetCode-Submissions/tree/main/0088-merge-sorted-array/) | Easy |
 | [0125-valid-palindrome](https://github.com/Alicia-Yu/LeetCode-Submissions/tree/main/0125-valid-palindrome/) | Easy |
 | [0141-linked-list-cycle](https://github.com/Alicia-Yu/LeetCode-Submissions/tree/main/0141-linked-list-cycle/) | Easy |
 | [0143-reorder-list](https://github.com/Alicia-Yu/LeetCode-Submissions/tree/main/0143-reorder-list/) | Medium |
@@ -101,6 +102,7 @@ Collection of LeetCode problems
 | [0049-group-anagrams](https://github.com/Alicia-Yu/LeetCode-Submissions/tree/main/0049-group-anagrams/) | Medium |
 | [0054-spiral-matrix](https://github.com/Alicia-Yu/LeetCode-Submissions/tree/main/0054-spiral-matrix/) | Medium |
 | [0059-spiral-matrix-ii](https://github.com/Alicia-Yu/LeetCode-Submissions/tree/main/0059-spiral-matrix-ii/) | Medium |
+| [0088-merge-sorted-array](https://github.com/Alicia-Yu/LeetCode-Submissions/tree/main/0088-merge-sorted-array/) | Easy |
 | [0217-contains-duplicate](https://github.com/Alicia-Yu/LeetCode-Submissions/tree/main/0217-contains-duplicate/) | Easy |
 | [2326-spiral-matrix-iv](https://github.com/Alicia-Yu/LeetCode-Submissions/tree/main/2326-spiral-matrix-iv/) | Medium |
 ## Matrix
@@ -131,6 +133,7 @@ Collection of LeetCode problems
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0049-group-anagrams](https://github.com/Alicia-Yu/LeetCode-Submissions/tree/main/0049-group-anagrams/) | Medium |
+| [0088-merge-sorted-array](https://github.com/Alicia-Yu/LeetCode-Submissions/tree/main/0088-merge-sorted-array/) | Easy |
 | [0217-contains-duplicate](https://github.com/Alicia-Yu/LeetCode-Submissions/tree/main/0217-contains-duplicate/) | Easy |
 | [0242-valid-anagram](https://github.com/Alicia-Yu/LeetCode-Submissions/tree/main/0242-valid-anagram/) | Easy |
 <!---LeetCode Topics End-->
