@@ -43,6 +43,7 @@ Collection of LeetCode problems
 | [0061-rotate-list](https://github.com/Alicia-Yu/LeetCode-Submissions/tree/main/0061-rotate-list/) | Medium |
 | [0082-remove-duplicates-from-sorted-list-ii](https://github.com/Alicia-Yu/LeetCode-Submissions/tree/main/0082-remove-duplicates-from-sorted-list-ii/) | Medium |
 | [0086-partition-list](https://github.com/Alicia-Yu/LeetCode-Submissions/tree/main/0086-partition-list/) | Medium |
+| [0125-valid-palindrome](https://github.com/Alicia-Yu/LeetCode-Submissions/tree/main/0125-valid-palindrome/) | Easy |
 | [0141-linked-list-cycle](https://github.com/Alicia-Yu/LeetCode-Submissions/tree/main/0141-linked-list-cycle/) | Easy |
 | [0143-reorder-list](https://github.com/Alicia-Yu/LeetCode-Submissions/tree/main/0143-reorder-list/) | Medium |
 | [0160-intersection-of-two-linked-lists](https://github.com/Alicia-Yu/LeetCode-Submissions/tree/main/0160-intersection-of-two-linked-lists/) | Easy |
@@ -118,6 +119,7 @@ Collection of LeetCode problems
 | ------- | ------- |
 | [0020-valid-parentheses](https://github.com/Alicia-Yu/LeetCode-Submissions/tree/main/0020-valid-parentheses/) | Easy |
 | [0049-group-anagrams](https://github.com/Alicia-Yu/LeetCode-Submissions/tree/main/0049-group-anagrams/) | Medium |
+| [0125-valid-palindrome](https://github.com/Alicia-Yu/LeetCode-Submissions/tree/main/0125-valid-palindrome/) | Easy |
 | [0242-valid-anagram](https://github.com/Alicia-Yu/LeetCode-Submissions/tree/main/0242-valid-anagram/) | Easy |
 ## Bracket Sequences
 | Problem Name | Difficulty |
