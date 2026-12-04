@@ -10,24 +10,19 @@
  */
 class Solution {
     public ListNode oddEvenList(ListNode head) {
-        ListNode odd = new ListNode(0); 
-        ListNode o = odd; 
-        ListNode even = new ListNode(0); 
-        ListNode e = even; 
-        int pos = 1; 
-        while (head != null) {
-            if (pos % 2 == 0) {
-                e.next = head; 
-                e = e.next; 
-            } else {
-                o.next = head;
-                o = o.next; 
-            }
-            head = head.next;
-            pos ++; 
+        if (head == null) {
+            return null; 
         }
-        e.next = null; 
-        o.next = even.next; 
-        return odd.next; 
+        ListNode odd = head;
+        ListNode even = head.next;
+        ListNode evenHead = even;
+        while (even != null && even.next != null) {
+            odd.next = even.next;
+            odd = odd.next;
+            even.next = odd.next;
+            even = even.next;
+        }
+        odd.next = evenHead;
+        return head; 
     }
 }
