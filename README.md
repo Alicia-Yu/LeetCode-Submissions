@@ -104,6 +104,7 @@ Collection of LeetCode problems
 | [0054-spiral-matrix](https://github.com/Alicia-Yu/LeetCode-Submissions/tree/main/0054-spiral-matrix/) | Medium |
 | [0059-spiral-matrix-ii](https://github.com/Alicia-Yu/LeetCode-Submissions/tree/main/0059-spiral-matrix-ii/) | Medium |
 | [0088-merge-sorted-array](https://github.com/Alicia-Yu/LeetCode-Submissions/tree/main/0088-merge-sorted-array/) | Easy |
+| [0153-find-minimum-in-rotated-sorted-array](https://github.com/Alicia-Yu/LeetCode-Submissions/tree/main/0153-find-minimum-in-rotated-sorted-array/) | Medium |
 | [0217-contains-duplicate](https://github.com/Alicia-Yu/LeetCode-Submissions/tree/main/0217-contains-duplicate/) | Easy |
 | [0704-binary-search](https://github.com/Alicia-Yu/LeetCode-Submissions/tree/main/0704-binary-search/) | Easy |
 | [2326-spiral-matrix-iv](https://github.com/Alicia-Yu/LeetCode-Submissions/tree/main/2326-spiral-matrix-iv/) | Medium |
@@ -142,6 +143,7 @@ Collection of LeetCode problems
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0035-search-insert-position](https://github.com/Alicia-Yu/LeetCode-Submissions/tree/main/0035-search-insert-position/) | Easy |
+| [0153-find-minimum-in-rotated-sorted-array](https://github.com/Alicia-Yu/LeetCode-Submissions/tree/main/0153-find-minimum-in-rotated-sorted-array/) | Medium |
 | [0278-first-bad-version](https://github.com/Alicia-Yu/LeetCode-Submissions/tree/main/0278-first-bad-version/) | Easy |
 | [0704-binary-search](https://github.com/Alicia-Yu/LeetCode-Submissions/tree/main/0704-binary-search/) | Easy |
 ## Interactive
