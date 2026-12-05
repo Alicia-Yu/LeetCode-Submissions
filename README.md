@@ -98,6 +98,7 @@ Collection of LeetCode problems
 | ------- | ------- |
 | [0001-two-sum](https://github.com/Alicia-Yu/LeetCode-Submissions/tree/main/0001-two-sum/) | Easy |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Alicia-Yu/LeetCode-Submissions/tree/main/0026-remove-duplicates-from-sorted-array/) | Easy |
+| [0033-search-in-rotated-sorted-array](https://github.com/Alicia-Yu/LeetCode-Submissions/tree/main/0033-search-in-rotated-sorted-array/) | Medium |
 | [0035-search-insert-position](https://github.com/Alicia-Yu/LeetCode-Submissions/tree/main/0035-search-insert-position/) | Easy |
 | [0048-rotate-image](https://github.com/Alicia-Yu/LeetCode-Submissions/tree/main/0048-rotate-image/) | Medium |
 | [0049-group-anagrams](https://github.com/Alicia-Yu/LeetCode-Submissions/tree/main/0049-group-anagrams/) | Medium |
@@ -142,6 +143,7 @@ Collection of LeetCode problems
 ## Binary Search
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0033-search-in-rotated-sorted-array](https://github.com/Alicia-Yu/LeetCode-Submissions/tree/main/0033-search-in-rotated-sorted-array/) | Medium |
 | [0035-search-insert-position](https://github.com/Alicia-Yu/LeetCode-Submissions/tree/main/0035-search-insert-position/) | Easy |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/Alicia-Yu/LeetCode-Submissions/tree/main/0153-find-minimum-in-rotated-sorted-array/) | Medium |
 | [0278-first-bad-version](https://github.com/Alicia-Yu/LeetCode-Submissions/tree/main/0278-first-bad-version/) | Easy |
