@@ -111,6 +111,7 @@ Collection of LeetCode problems
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Alicia-Yu/LeetCode-Submissions/tree/main/0121-best-time-to-buy-and-sell-stock/) | Easy |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/Alicia-Yu/LeetCode-Submissions/tree/main/0153-find-minimum-in-rotated-sorted-array/) | Medium |
 | [0217-contains-duplicate](https://github.com/Alicia-Yu/LeetCode-Submissions/tree/main/0217-contains-duplicate/) | Easy |
+| [0643-maximum-average-subarray-i](https://github.com/Alicia-Yu/LeetCode-Submissions/tree/main/0643-maximum-average-subarray-i/) | Easy |
 | [0704-binary-search](https://github.com/Alicia-Yu/LeetCode-Submissions/tree/main/0704-binary-search/) | Easy |
 | [0912-sort-an-array](https://github.com/Alicia-Yu/LeetCode-Submissions/tree/main/0912-sort-an-array/) | Medium |
 | [2326-spiral-matrix-iv](https://github.com/Alicia-Yu/LeetCode-Submissions/tree/main/2326-spiral-matrix-iv/) | Medium |
@@ -191,4 +192,8 @@ Collection of LeetCode problems
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0075-sort-colors](https://github.com/Alicia-Yu/LeetCode-Submissions/tree/main/0075-sort-colors/) | Medium |
+## Sliding Window
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0643-maximum-average-subarray-i](https://github.com/Alicia-Yu/LeetCode-Submissions/tree/main/0643-maximum-average-subarray-i/) | Easy |
 <!---LeetCode Topics End-->
