@@ -108,6 +108,7 @@ Collection of LeetCode problems
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/Alicia-Yu/LeetCode-Submissions/tree/main/0153-find-minimum-in-rotated-sorted-array/) | Medium |
 | [0217-contains-duplicate](https://github.com/Alicia-Yu/LeetCode-Submissions/tree/main/0217-contains-duplicate/) | Easy |
 | [0704-binary-search](https://github.com/Alicia-Yu/LeetCode-Submissions/tree/main/0704-binary-search/) | Easy |
+| [0912-sort-an-array](https://github.com/Alicia-Yu/LeetCode-Submissions/tree/main/0912-sort-an-array/) | Medium |
 | [2326-spiral-matrix-iv](https://github.com/Alicia-Yu/LeetCode-Submissions/tree/main/2326-spiral-matrix-iv/) | Medium |
 ## Matrix
 | Problem Name | Difficulty |
@@ -140,6 +141,7 @@ Collection of LeetCode problems
 | [0088-merge-sorted-array](https://github.com/Alicia-Yu/LeetCode-Submissions/tree/main/0088-merge-sorted-array/) | Easy |
 | [0217-contains-duplicate](https://github.com/Alicia-Yu/LeetCode-Submissions/tree/main/0217-contains-duplicate/) | Easy |
 | [0242-valid-anagram](https://github.com/Alicia-Yu/LeetCode-Submissions/tree/main/0242-valid-anagram/) | Easy |
+| [0912-sort-an-array](https://github.com/Alicia-Yu/LeetCode-Submissions/tree/main/0912-sort-an-array/) | Medium |
 ## Binary Search
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -152,4 +154,28 @@ Collection of LeetCode problems
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0278-first-bad-version](https://github.com/Alicia-Yu/LeetCode-Submissions/tree/main/0278-first-bad-version/) | Easy |
+## Divide and Conquer
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0912-sort-an-array](https://github.com/Alicia-Yu/LeetCode-Submissions/tree/main/0912-sort-an-array/) | Medium |
+## Heap (Priority Queue)
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0912-sort-an-array](https://github.com/Alicia-Yu/LeetCode-Submissions/tree/main/0912-sort-an-array/) | Medium |
+## Merge Sort
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0912-sort-an-array](https://github.com/Alicia-Yu/LeetCode-Submissions/tree/main/0912-sort-an-array/) | Medium |
+## Bucket Sort
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0912-sort-an-array](https://github.com/Alicia-Yu/LeetCode-Submissions/tree/main/0912-sort-an-array/) | Medium |
+## Radix Sort
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0912-sort-an-array](https://github.com/Alicia-Yu/LeetCode-Submissions/tree/main/0912-sort-an-array/) | Medium |
+## Counting Sort
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0912-sort-an-array](https://github.com/Alicia-Yu/LeetCode-Submissions/tree/main/0912-sort-an-array/) | Medium |
 <!---LeetCode Topics End-->
